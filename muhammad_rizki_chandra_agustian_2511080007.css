@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* biar kalo scroll teh 5 fps tapi smooth */
+html {
+    scroll-behavior: smooth;
+}
+
+.header {
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    position: fixed;
+    width: 100%;
+}
+
+.logo a {
+    color: white;
+    font-size: 24px;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: cursive;
+}
+
+.logo a:hover {
+    color: yellow;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.nav a:hover {
+    color: yellow;
+}
+
+.pengenalan {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0F172A;
+    color: white;
+    padding: 60px 80px;
+    height: 100vh;
+}
+
+.pengenalan .teks {
+    width: 50%;
+    font-size: 28px;
+}
+
+.pengenalan .gambar {
+    width: 45%;
+    text-align: center;
+}
+
+.pengenalan img {
+    width: 80%;
+    border-radius: 10px;
+}
+
+.produk {
+    background-color: #1E293B;
+    color: white;
+    padding: 60px 40px;
+    text-align: center;
+    height: 100vh;
+}
+
+.judul-produk {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.container {
+    flex: 3;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.produk-gweh {
+    background-color: #0F172A;
+    border-radius: 10px;
+    padding: 20px;
+    width: 30%;
+    min-width: 250px;
+    box-sizing: border-box;
+    text-align: center;
+    border: 1px solid #334155;
+}
+
+.primo {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 10px;
+}
+
+.produk-gweh h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.produk-gweh p {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #E2E8F0;
+}
+
+.tombol {
+    background-color: aqua;
+    border: none;
+    color: black;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.tombol:hover {
+    background-color: #7fffd4;
+}
+
+.footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
